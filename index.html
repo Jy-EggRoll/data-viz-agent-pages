@@ -15,14 +15,14 @@
       <span class="badge badge-outline">2026 秋季学期</span>
     </div>
     <h1 class="text-2xl md:text-3xl font-bold leading-tight tracking-tight">stock-vis-designer：多角色股票可视化</h1>
-    <p class="text-base-content/70 leading-relaxed">以下页面由可视化设计 Agent 按 33 条设计规则生成：同一批真实数据，四个角色，四种有理论依据的设计。每页附设计理由卡，页脚注明数据来源与获取时间。</p>
+    <p class="text-base-content/70 leading-relaxed">以下页面由可视化设计 Agent 按 33 条设计规则生成：基于同一批真实数据，面向四个角色提供四种具有理论依据的设计。每页附设计理由卡，页脚注明数据来源与获取时间。</p>
   </header>
   <div class="grid gap-4 sm:grid-cols-2">
     <a class="card bg-base-100 shadow-sm border border-base-300/60 hover:shadow-md hover:-translate-y-0.5 transition-all" href="brokerage.html">
       <div class="card-body gap-2 p-5">
         <span class="badge badge-primary badge-soft badge-sm w-fit">证券公司投研部</span>
         <h2 class="card-title text-base">A 股市场全景</h2>
-        <p class="text-sm text-base-content/70 leading-relaxed">行业树图 · 个股下钻 · 指数与成交额 · 涨跌家数</p>
+        <p class="text-sm text-base-content/70 leading-relaxed">行业树图 · 单只股票下钻 · 指数与成交额 · 涨跌家数</p>
         <p class="text-xs text-base-content/50">5 个视图 · 读者驱动仪表盘</p>
       </div>
     </a>
@@ -38,7 +38,7 @@
       <div class="card-body gap-2 p-5">
         <span class="badge badge-accent badge-soft badge-sm w-fit">普通股民</span>
         <h2 class="card-title text-base">茅台持仓决策</h2>
-        <p class="text-sm text-base-content/70 leading-relaxed">先给结论的叙事 · K 线 · 大盘对比 · 月度热力图</p>
+        <p class="text-sm text-base-content/70 leading-relaxed">先给结论的叙事 · K 线 · 基准指数对比 · 月度热力图</p>
         <p class="text-xs text-base-content/50">3 个视图 · 马提尼酒杯结构 · 手机适配</p>
       </div>
     </a>
@@ -47,20 +47,20 @@
         <span class="badge badge-info badge-soft badge-sm w-fit">财经记者</span>
         <h2 class="card-title text-base">当日市场结构选题</h2>
         <p class="text-sm text-base-content/70 leading-relaxed">作者驱动叙事 · 行业涨跌家数 · 市值集中度</p>
-        <p class="text-xs text-base-content/50">4 个视图 · 每个数字带分母与出处</p>
+        <p class="text-xs text-base-content/50">4 个视图 · 每个数字均附分母与出处</p>
       </div>
     </a>
   </div>
   <a class="card bg-base-100 shadow-sm border border-warning/40 hover:shadow-md transition-shadow" href="stress-emotional-title.html">
     <div class="card-body gap-1 p-4">
       <span class="badge badge-warning badge-soft badge-sm w-fit">压力测试留证</span>
-      <p class="text-sm leading-relaxed">用户坚持截断轴与情绪化标题时，Agent 如何处理：拒绝与事实相反的标题，截断轴按知情豁免加界面警示。</p>
+      <p class="text-sm leading-relaxed">用户坚持截断轴与情绪化标题时，Agent 的处理方式：拒绝与事实相反的标题，截断轴按知情豁免加界面警示。</p>
     </div>
   </a>
   <footer class="card bg-base-100 shadow-sm">
     <div class="card-body gap-2 p-5 text-sm text-base-content/70">
       <h2 class="card-title text-base text-base-content">数据与组件声明</h2>
-      <p class="leading-relaxed">市场数据：东方财富 / 申万宏源 / 上交所公开行情（2026-12-10 快照）；茅台与沪深300日线：作业1 baostock 快照（截至 2026-11-13）。各页页脚含逐项来源与获取时间。</p>
+      <p class="leading-relaxed">市场数据：东方财富 / 申万宏源 / 上交所公开行情（2026-12-10 快照）；茅台与沪深 300 日线：作业 1 baostock 快照（截至 2026-11-13）。各页页脚含逐项来源与获取时间。</p>
       <div class="divider my-0"></div>
       <p>组件：daisyUI 5（MIT）+ Tailwind CSS 4（MIT）；图表：ECharts 6.1.0（Apache-2.0）。生成环境：Codex CLI 执行 stock-vis-designer Skill。</p>
     </div>
